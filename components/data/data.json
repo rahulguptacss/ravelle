@@ -1,0 +1,499 @@
+{
+  "common": {
+    "Header": {
+      "logo_text": "Ravelle Haute Horlogerie",
+      "logo": "/logo/logo.png",
+      "top_bar": {
+        "address": "123 Education Lane, New York, NY 10001",
+        "hours": "Mon - Sat: 10:00 AM - 7:00 PM EST",
+        "phone": "+100000000000",
+        "phone_href": "tel:+100000000000",
+        "email": "info@xyz.com",
+        "email_href": "mailto:info@xyz.com"
+      },
+      "links": [
+        { "name": "Home", "href": "#home" },
+        { "name": "About", "href": "#about" },
+        { "name": "Services", "href": "#services" },
+        { "name": "Why Choose Us", "href": "#why-choose-us" },
+        { "name": "Timepieces", "href": "#timepieces" },
+        { "name": "Process", "href": "#process" },
+        { "name": "Testimonials", "href": "#testimonials" },
+        { "name": "FAQ", "href": "#faq" }
+      ],
+      "button_text": "Contact Us",
+      "button_href": "#contact",
+      "phone": "+100000000000",
+      "phone_href": "tel:+100000000000",
+      "menu_toggle_aria": "Toggle navigation menu",
+      "close_menu_aria": "Close navigation menu"
+    },
+    "Footer": {
+      "logo_text": "Ravelle Haute Horlogerie",
+      "logo": "/logo/logo.png",
+      "description": "Independent Swiss mechanical watchmaking and authenticated collector timepieces curated across Geneva and New York.",
+      "quick_links_title": "Salon Navigation",
+      "contact_title": "Private Salon",
+      "address": "123 Education Lane, New York, NY 10001",
+      "phone": "+100000000000",
+      "phone_href": "tel:+100000000000",
+      "email": "info@xyz.com",
+      "email_href": "mailto:info@xyz.com",
+      "hours": "Mon - Sat: 10:00 AM - 7:00 PM EST",
+      "certification_badge": "COSC Chronometer & Geneva Seal Verified",
+      "links": [
+        { "name": "Home", "href": "#home" },
+        { "name": "About", "href": "#about" },
+        { "name": "Services", "href": "#services" },
+        { "name": "Why Choose Us", "href": "#why-choose-us" },
+        { "name": "Timepieces", "href": "#timepieces" },
+        { "name": "Process", "href": "#process" },
+        { "name": "Testimonials", "href": "#testimonials" },
+        { "name": "Contact Us", "href": "#contact" },
+        { "name": "FAQ", "href": "#faq" }
+      ],
+      "support_title": "Maison Policies",
+      "support_links": [
+        { "name": "Provenance Guarantee", "href": "#why-choose-us" },
+        { "name": "Calibre Servicing", "href": "#services" },
+        { "name": "Collector Inquiries", "href": "#contact" },
+        { "name": "Frequently Asked Questions", "href": "#faq" }
+      ],
+      "socials": [
+        { "name": "Instagram", "href": "https://instagram.com" },
+        { "name": "LinkedIn", "href": "https://linkedin.com" },
+        { "name": "YouTube", "href": "https://youtube.com" }
+      ],
+      "copyright": "Copyright © 2026. All rights reserved. Powered by",
+      "powered_by": {
+        "name": "Lestow",
+        "href": "https://lestow.com/"
+      }
+    },
+    "BackToTop": {
+      "aria_label": "Back to top"
+    }
+  },
+  "categories": {
+    "Luxury": {
+      "templateComponents": {
+        "template-1": {
+          "pages": {
+            "home": {
+              "metadata": {
+                "title": "Ravelle | Swiss Mechanical Watches & Haute Horlogerie",
+                "description": "Discover Ravelle's curated collection of Swiss mechanical watches, perpetual calendars, tourbillons, and authenticated archival timepieces."
+              },
+              "components": [
+                { "key": "hero", "component": "Hero" },
+                { "key": "about", "component": "About" },
+                { "key": "services", "component": "Services" },
+                { "key": "why_choose_us", "component": "WhyChooseUs" },
+                { "key": "timepieces", "component": "Timepieces" },
+                { "key": "process", "component": "Process" },
+                { "key": "testimonials", "component": "Testimonials" },
+                { "key": "contact", "component": "Contact" },
+                { "key": "faq", "component": "Faq" }
+              ]
+            }
+          },
+          "sections": {
+            "hero": {
+              "id": "home",
+              "eyebrow": "Geneva · New York Atelier",
+              "title_start": "Mechanical Mastery",
+              "title_highlight": "Built for Generations",
+              "title_end": "On Your Wrist",
+              "description": "Ravelle curates COSC-certified mechanical calibres, rare archival chronographs, and bespoke dress watches with full provenance documentation.",
+              "primary_button_text": "Explore Watches",
+              "primary_button_href": "#services",
+              "secondary_button_text": "Private Viewing",
+              "secondary_button_href": "#contact",
+              "image": "/img/service-watches.webp",
+              "image_alt": "Ravelle luxury Swiss mechanical watches showcase",
+              "trust_badge": {
+                "rating": "4.9 / 5.0",
+                "rating_text": "Collector Rating",
+                "stat_value": "520+",
+                "stat_text": "Authenticated Timepieces Delivered"
+              },
+              "features_strip": [
+                { "icon": "shield", "text": "5-Year Mechanical Warranty" },
+                { "icon": "award", "text": "6-Position COSC Timing" },
+                { "icon": "clock", "text": "72-Hour Power Reserve" },
+                { "icon": "truck", "text": "Insured Armored Dispatch" }
+              ]
+            },
+            "about": {
+              "id": "about",
+              "eyebrow": "Our Heritage",
+              "title": "Independent Swiss",
+              "title_highlight": "Watchmaking Discipline",
+              "description": "Founded by master watchmakers, Ravelle pairs hand-beveled bridges and Breguet overcoil hairsprings with rigorous modern chronometry.",
+              "experience_years": "45+",
+              "experience_text": "Years of Horological Mastery & Movement Conservation",
+              "image_primary": "/img/about-watchmaker.webp",
+              "image_primary_alt": "Ravelle master watchmaker regulating a mechanical balance wheel",
+              "image_secondary": "/img/service-watches.webp",
+              "image_secondary_alt": "Curated Ravelle mechanical dress watch and chronograph",
+              "checklist": [
+                "Hand-finished Geneva stripes & anglage",
+                "Six-position amplitude & beat-error testing",
+                "Numbered archival provenance dossier",
+                "Complimentary annual water-resistance check"
+              ],
+              "action_button_text": "Explore Timepieces",
+              "action_button_href": "#timepieces",
+              "trust_stat_title": "Geneva & Fifth Ave",
+              "trust_stat_subtitle": "Private Collector Vaults"
+            },
+            "services": {
+              "id": "services",
+              "eyebrow": "Our Services",
+              "title": "Bespoke Horological",
+              "title_highlight": "Services",
+              "subtitle": "From cleanroom movement overhauls to confidential reference sourcing, our Geneva-trained watchmakers care for every calibre.",
+              "cta_text": "Schedule Private Viewing",
+              "cta_href": "#contact",
+              "autoplay_ms": 4200,
+              "prev_aria": "Previous watchmaking service",
+              "next_aria": "Next watchmaking service",
+              "items": [
+                {
+                  "id": "movement-overhaul",
+                  "number": "01",
+                  "tag": "Atelier Care",
+                  "icon": "settings",
+                  "title": "Complete Movement Overhaul",
+                  "description": "Full ultrasonic disassembly, synthetic jewel lubrication, gasket replacement, and six-position COSC regulation.",
+                  "image": "/img/service-restoration.webp",
+                  "link_text": "Book Servicing",
+                  "link_href": "#contact"
+                },
+                {
+                  "id": "authentication-audit",
+                  "number": "02",
+                  "tag": "Forensics",
+                  "icon": "watch",
+                  "title": "Authentication & Timing Audit",
+                  "description": "Macro bridge inspection, serial extraction, and amplitude testing backed by a signed Ravelle provenance dossier.",
+                  "image": "/img/service-watches.webp",
+                  "link_text": "Request Audit",
+                  "link_href": "#contact"
+                },
+                {
+                  "id": "case-conservation",
+                  "number": "03",
+                  "tag": "Conservation",
+                  "icon": "sparkles",
+                  "title": "Case & Bracelet Conservation",
+                  "description": "Laser micro-welding and museum-grade satin brushing that preserves original factory bevels and vintage patina.",
+                  "image": "/img/service-estate.webp",
+                  "link_text": "Consult Specialist",
+                  "link_href": "#contact"
+                },
+                {
+                  "id": "private-sourcing",
+                  "number": "04",
+                  "tag": "Concierge",
+                  "icon": "crown",
+                  "title": "Private Reference Sourcing",
+                  "description": "Confidential off-market acquisition of rare perpetuals, tourbillons, and auction-grade vintage chronographs.",
+                  "image": "/img/service-vault.webp",
+                  "link_text": "Request Sourcing",
+                  "link_href": "#contact"
+                },
+                {
+                  "id": "strap-tailoring",
+                  "number": "05",
+                  "tag": "Bespoke Fit",
+                  "icon": "history",
+                  "title": "Bespoke Strap & Clasp Tailoring",
+                  "description": "Hand-stitched alligator or calfskin straps fitted with 18k gold pin buckles or deployant clasps to your wrist profile.",
+                  "image": "/img/about-watchmaker.webp",
+                  "link_text": "Schedule Fitting",
+                  "link_href": "#contact"
+                }
+              ]
+            },
+            "why_choose_us": {
+              "id": "why-choose-us",
+              "eyebrow": "Why Choose Us",
+              "title": "Engineered for Precision,",
+              "title_highlight": "Guaranteed for Life",
+              "subtitle": "Every mechanical timepiece entering the Ravelle salon passes multi-stage chronometric and metallurgical verification.",
+              "image": "/img/why-craftsmanship.webp",
+              "image_alt": "Ravelle skeletonized mechanical timepiece close-up",
+              "showcase_badge": "Ravelle Provenance Seal",
+              "items": [
+                {
+                  "badge": "01 • Chronometry",
+                  "icon": "watch",
+                  "title": "72-Hour COSC Regulation",
+                  "description": "Each calibre is tested across six orientations and three thermal bands to maintain -2/+2 seconds daily precision.",
+                  "guarantee_text": "Signed timing certificate & 5-year mechanical warranty included",
+                  "image": "/img/why-craftsmanship.webp",
+                  "image_alt": "Ravelle openworked gold watch regulated for chronometric accuracy"
+                },
+                {
+                  "badge": "02 • Authenticity",
+                  "icon": "award",
+                  "title": "Macro Movement Verification",
+                  "description": "Every vintage and modern reference undergoes serial, bridge-engraving, and case-hallmark forensics.",
+                  "guarantee_text": "Lifetime authenticity guarantee backed by archival dossier",
+                  "image": "/img/service-watches.webp",
+                  "image_alt": "Authenticated Swiss mechanical timepiece dial and movement"
+                },
+                {
+                  "badge": "03 • Conservation",
+                  "icon": "shield",
+                  "title": "Cleanroom Atelier Servicing",
+                  "description": "Factory-trained watchmakers restore movements using genuine Swiss components while preserving original patina.",
+                  "guarantee_text": "Complimentary ultrasonic bracelet & clasp refinement",
+                  "image": "/img/service-restoration.webp",
+                  "image_alt": "Watchmaker servicing mechanical watch gears under magnification"
+                },
+                {
+                  "badge": "04 • Logistics",
+                  "icon": "gem",
+                  "title": "Armored Worldwide Delivery",
+                  "description": "Discreet bonded courier dispatch with full Lloyd's transit underwriting direct to your home or bank vault.",
+                  "guarantee_text": "100% insured door-to-door signature handover globally",
+                  "image": "/img/service-vault.webp",
+                  "image_alt": "Ravelle watch travel roll and presentation box in private lounge"
+                }
+              ]
+            },
+            "timepieces": {
+              "id": "timepieces",
+              "eyebrow": "Signature Timepieces",
+              "title": "Iconic Mechanical",
+              "title_highlight": "References",
+              "subtitle": "Limited-production calibres and collector-grade references available for private salon viewing and insured acquisition.",
+              "items": [
+                {
+                  "reference": "Ref. RV-01",
+                  "calibre": "Manual Tourbillon",
+                  "name": "Squelette Or Rose",
+                  "specs": "40mm · 18k Rose Gold · 72h Reserve",
+                  "image": "/img/why-craftsmanship.webp",
+                  "cta_text": "Inquire Reference",
+                  "cta_href": "#contact"
+                },
+                {
+                  "reference": "Ref. RV-02",
+                  "calibre": "Grand Feu Enamel",
+                  "name": "Chronomètre Classique",
+                  "specs": "39mm · Platinum 950 · COSC Certified",
+                  "image": "/img/service-watches.webp",
+                  "cta_text": "Inquire Reference",
+                  "cta_href": "#contact"
+                },
+                {
+                  "reference": "Ref. RV-03",
+                  "calibre": "Column-Wheel Chrono",
+                  "name": "Héritage Tachymètre",
+                  "specs": "38.5mm · 18k Yellow Gold · Archival",
+                  "image": "/img/service-estate.webp",
+                  "cta_text": "Inquire Reference",
+                  "cta_href": "#contact"
+                },
+                {
+                  "reference": "Ref. RV-04",
+                  "calibre": "Automatic Micro-Rotor",
+                  "name": "Atelier Squelette Noir",
+                  "specs": "41mm · Titanium & Gold · 65h Reserve",
+                  "image": "/img/service-restoration.webp",
+                  "cta_text": "Inquire Reference",
+                  "cta_href": "#contact"
+                }
+              ]
+            },
+            "process": {
+              "id": "process",
+              "eyebrow": "Collector Journey",
+              "title": "From Briefing to",
+              "title_highlight": "Wrist Handover",
+              "subtitle": "Acquiring or servicing a mechanical timepiece at Ravelle follows four transparent, confidential milestones.",
+              "steps": [
+                {
+                  "step": "01",
+                  "icon": "compass",
+                  "title": "Reference Consultation",
+                  "description": "Share your desired complication, case metal, or archival era with our senior watch advisor in person or privately online.",
+                  "tag": "Confidential Collector Brief"
+                },
+                {
+                  "step": "02",
+                  "icon": "watch",
+                  "title": "Loupe & Timing Audit",
+                  "description": "Review high-resolution movement macros, six-position timing sheets, and original extract documentation before committing.",
+                  "tag": "Verified Calibre Report"
+                },
+                {
+                  "step": "03",
+                  "icon": "gem",
+                  "title": "Strap & Sizing Tailoring",
+                  "description": "Select hand-stitched alligator or calfskin straps and have bracelet links micro-adjusted to your exact wrist profile.",
+                  "tag": "Bespoke Fit & Finish"
+                },
+                {
+                  "step": "04",
+                  "icon": "sparkles",
+                  "title": "Insured Vault Handover",
+                  "description": "Receive your timepiece in our Fifth Avenue salon or via armored insured courier with your signed warranty dossier.",
+                  "tag": "5-Year Mechanical Warranty"
+                }
+              ]
+            },
+            "testimonials": {
+              "id": "testimonials",
+              "eyebrow": "Testimonials",
+              "title": "Trusted by Discerning",
+              "title_highlight": "Watch Collectors",
+              "subtitle": "Reflections from patrons who acquired rare mechanical references and entrusted heirloom calibres to Ravelle.",
+              "overall_rating": "4.9 / 5.0",
+              "reviews_count": "520+ Verified Collectors",
+              "prev_aria": "Previous collector review",
+              "next_aria": "Next collector review",
+              "autoplay_ms": 4200,
+              "items": [
+                {
+                  "quote": "Ravelle sourced an unpolished 18k rose gold chronograph I had hunted for six years, complete with original box and timing papers.",
+                  "name": "Alexander Reid",
+                  "role": "Private Collector, Zurich",
+                  "avatar": "/img/testimonial-1.webp",
+                  "rating": 5,
+                  "acquisition": "Heritage Chronograph Reference"
+                },
+                {
+                  "quote": "Their macro movement dossier and transparent amplitude readings gave me complete confidence acquiring my first perpetual calendar.",
+                  "name": "Victoria Chen",
+                  "role": "Managing Partner, New York",
+                  "avatar": "/img/testimonial-2.webp",
+                  "rating": 5,
+                  "acquisition": "Perpetual Calendar Acquisition"
+                },
+                {
+                  "quote": "Henri's cleanroom overhaul returned my grandfather's 1968 dress watch to chronometer accuracy without touching the original dial patina.",
+                  "name": "Marcus Thorne",
+                  "role": "Architect, London",
+                  "avatar": "/img/testimonial-3.webp",
+                  "rating": 5,
+                  "acquisition": "Full Calibre Conservation"
+                },
+                {
+                  "quote": "From private salon viewing to armored delivery in Geneva, every detail of my tourbillon commission was handled with quiet precision.",
+                  "name": "Claire Beaumont",
+                  "role": "Aviation Executive, Geneva",
+                  "avatar": "/img/service-watches.webp",
+                  "rating": 5,
+                  "acquisition": "Openworked Tourbillon Edition"
+                }
+              ]
+            },
+            "contact": {
+              "id": "contact",
+              "eyebrow": "Contact Us",
+              "title": "Reserve a Private",
+              "title_highlight": "Watch Viewing",
+              "subtitle": "Connect with a Ravelle horologist for private salon appointments, reference sourcing, or mechanical servicing.",
+              "info": {
+                "image": "/img/service-vault.webp",
+                "image_alt": "Ravelle Private Vault Lounge and watch presentation roll",
+                "address_title": "Flagship Salon",
+                "address": "123 Education Lane, New York, NY 10001",
+                "hours_title": "Salon Hours",
+                "hours": "Mon - Sat: 10:00 AM - 7:00 PM EST",
+                "phone_title": "Concierge Desk",
+                "phone": "+100000000000",
+                "phone_href": "tel:+100000000000",
+                "email_title": "Direct Email",
+                "email": "info@xyz.com",
+                "email_href": "mailto:info@xyz.com",
+                "salon_badge": "Private Vault Lounge Available",
+                "guarantee_badge": "By Appointment & Discreet Walk-In Welcome"
+              },
+              "form": {
+                "form_title": "Request a Horology Consultation",
+                "form_subtitle": "Share your preferred reference or service inquiry and an accredited watchmaker will respond within two hours.",
+                "services_label": "Area of Interest",
+                "services_placeholder": "Select Area of Interest *",
+                "services_options": [
+                  "Dress & Signature Watches",
+                  "Tourbillons & Complications",
+                  "Vintage & Estate References",
+                  "Mechanical Watch Servicing",
+                  "Private Reference Sourcing"
+                ],
+                "first_name_placeholder": "First Name *",
+                "last_name_placeholder": "Last Name *",
+                "phone_placeholder": "Phone Number *",
+                "email_placeholder": "Email Address *",
+                "subject_placeholder": "Preferred Reference / Inquiry Subject *",
+                "message_placeholder": "Tell us about the calibre, era, or servicing request *",
+                "submit_button": "Schedule Private Viewing",
+                "submit_loading": "Reserving Concierge...",
+                "error_required": "Please complete all required fields before submitting your request.",
+                "success_title": "Private Viewing Requested",
+                "success_message": "Thank you for contacting Ravelle. A senior horologist will reach out shortly to confirm your appointment.",
+                "reset_button": "Send Another Request"
+              }
+            },
+            "faq": {
+              "id": "faq",
+              "eyebrow": "Atelier FAQ",
+              "title": "Questions on Calibres &",
+              "title_highlight": "Provenance",
+              "subtitle": "Essential details on COSC timing certification, movement servicing, and insured global watch delivery.",
+              "categories": [
+                "All Inquiries",
+                "Timepieces",
+                "Servicing",
+                "Concierge"
+              ],
+              "support_box": {
+                "title": "Seeking a Specific Reference?",
+                "subtitle": "Speak directly with our senior watchmaker regarding off-market sourcing, calibre specs, or strap sizing.",
+                "button_text": "Contact Watch Concierge",
+                "button_href": "#contact"
+              },
+              "items": [
+                {
+                  "category": "Timepieces",
+                  "question": "Are Ravelle watches independently timing-certified?",
+                  "answer": "Every Ravelle calibre completes six-position chronometric regulation and ships with a signed timing dossier and 5-year warranty."
+                },
+                {
+                  "category": "Servicing",
+                  "question": "How long does a full movement overhaul take?",
+                  "answer": "Three-hand automatic and manual calibres complete ultrasonic servicing in 3 to 4 weeks; chronographs and tourbillons require 6 to 8 weeks."
+                },
+                {
+                  "category": "Timepieces",
+                  "question": "Do vintage watches include an authenticity guarantee?",
+                  "answer": "Every archival reference passes serial verification, movement bridge inspection, and pressure testing, backed by a 24-month warranty."
+                },
+                {
+                  "category": "Concierge",
+                  "question": "How are watches shipped to global collectors?",
+                  "answer": "All domestic and international orders travel via bonded armored courier under full Lloyd's transit underwriting until signed receipt."
+                },
+                {
+                  "category": "Servicing",
+                  "question": "Can I request custom strap and clasp sizing?",
+                  "answer": "Our salon prepares hand-stitched alligator or calfskin straps and sizes bracelet links precisely to your wrist measurements before dispatch."
+                },
+                {
+                  "category": "Concierge",
+                  "question": "Can I book a private Fifth Avenue viewing?",
+                  "answer": "Private salon appointments are available Monday through Saturday so you can inspect calibres under loupe with our senior watchmaker."
+                }
+              ]
+            }
+          }
+        }
+      }
+    }
+  }
+}
