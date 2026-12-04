@@ -32,8 +32,8 @@
       "logo_text": "Ravelle Haute Horlogerie",
       "logo": "/logo/logo.png",
       "description": "Independent Swiss mechanical watchmaking and authenticated collector timepieces curated across Geneva and New York.",
-      "quick_links_title": "Salon Navigation",
-      "contact_title": "Private Salon",
+      "quick_links_title": "Services Navigation",
+      "contact_title": "Private Services",
       "address": "123 Education Lane, New York, NY 10001",
       "phone": "+100000000000",
       "phone_href": "tel:+100000000000",
@@ -221,7 +221,7 @@
               "eyebrow": "Why Choose Us",
               "title": "Engineered for Precision,",
               "title_highlight": "Guaranteed for Life",
-              "subtitle": "Every mechanical timepiece entering the Ravelle salon passes multi-stage chronometric and metallurgical verification.",
+              "subtitle": "Every mechanical timepiece entering Ravelle services passes multi-stage chronometric and metallurgical verification.",
               "image": "/img/why-craftsmanship.webp",
               "image_alt": "Ravelle skeletonized mechanical timepiece close-up",
               "showcase_badge": "Ravelle Provenance Seal",
@@ -269,7 +269,7 @@
               "eyebrow": "Signature Timepieces",
               "title": "Iconic Mechanical",
               "title_highlight": "References",
-              "subtitle": "Limited-production calibres and collector-grade references available for private salon viewing and insured acquisition.",
+              "subtitle": "Limited-production calibres and collector-grade references available for private services viewing and insured acquisition.",
               "items": [
                 {
                   "reference": "Ref. RV-01",
@@ -341,7 +341,7 @@
                   "step": "04",
                   "icon": "sparkles",
                   "title": "Insured Vault Handover",
-                  "description": "Receive your timepiece in our Fifth Avenue salon or via armored insured courier with your signed warranty dossier.",
+                  "description": "Receive your timepiece through our Fifth Avenue services or via armored insured courier with your signed warranty dossier.",
                   "tag": "5-Year Mechanical Warranty"
                 }
               ]
@@ -383,7 +383,7 @@
                   "acquisition": "Full Calibre Conservation"
                 },
                 {
-                  "quote": "From private salon viewing to armored delivery in Geneva, every detail of my tourbillon commission was handled with quiet precision.",
+                  "quote": "From private services viewing to armored delivery in Geneva, every detail of my tourbillon commission was handled with quiet precision.",
                   "name": "Claire Beaumont",
                   "role": "Aviation Executive, Geneva",
                   "avatar": "/img/service-watches.webp",
@@ -397,13 +397,13 @@
               "eyebrow": "Contact Us",
               "title": "Reserve a Private",
               "title_highlight": "Watch Viewing",
-              "subtitle": "Connect with a Ravelle horologist for private salon appointments, reference sourcing, or mechanical servicing.",
+              "subtitle": "Connect with a Ravelle horologist for private services appointments, reference sourcing, or mechanical servicing.",
               "info": {
                 "image": "/img/service-vault.webp",
                 "image_alt": "Ravelle Private Vault Lounge and watch presentation roll",
-                "address_title": "Flagship Salon",
+                "address_title": "Flagship Services",
                 "address": "123 Education Lane, New York, NY 10001",
-                "hours_title": "Salon Hours",
+                "hours_title": "Service Hours",
                 "hours": "Mon - Sat: 10:00 AM - 7:00 PM EST",
                 "phone_title": "Concierge Desk",
                 "phone": "+100000000000",
@@ -482,12 +482,12 @@
                 {
                   "category": "Servicing",
                   "question": "Can I request custom strap and clasp sizing?",
-                  "answer": "Our salon prepares hand-stitched alligator or calfskin straps and sizes bracelet links precisely to your wrist measurements before dispatch."
+                  "answer": "Our services prepare hand-stitched alligator or calfskin straps and size bracelet links precisely to your wrist measurements before dispatch."
                 },
                 {
                   "category": "Concierge",
                   "question": "Can I book a private Fifth Avenue viewing?",
-                  "answer": "Private salon appointments are available Monday through Saturday so you can inspect calibres under loupe with our senior watchmaker."
+                  "answer": "Private services appointments are available Monday through Saturday so you can inspect calibres under loupe with our senior watchmaker."
                 }
               ]
             }
