@@ -194,7 +194,7 @@ export default function Contact({ data }: { data: ContactSectionData }) {
               sizes="(max-width: 1024px) 100vw, 40vw"
               className="object-cover"
             />
-            <div className="absolute inset-0 bg-gradient-to-t from-[#090806] via-[#090806]/55 to-[#090806]/20" />
+            <div className="absolute inset-0 bg-gradient-to-t from-[#090806]/90 via-[#090806]/35 to-transparent" />
 
             <div className="relative z-10 space-y-3">
               <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-[#090806]/85 backdrop-blur-sm border border-[#c89d66]/45 text-[10px] font-bold uppercase tracking-wider text-[#dfc08f]">

@@ -131,7 +131,7 @@ export default function Header({ data }: { data: HeaderData }) {
                 e.preventDefault();
                 scrollTo(data.button_href);
               }}
-              className="inline-flex items-center gap-2 rounded-sm border border-[#c89d66]/60 bg-transparent hover:bg-[#c89d66] text-[#dfc08f] hover:text-[#090806] px-4 sm:px-5 py-2.5 text-[11px] font-semibold uppercase tracking-[0.18em] whitespace-nowrap transition-colors group"
+              className="hidden lg:inline-flex items-center gap-2 rounded-sm border border-[#c89d66]/60 bg-transparent hover:bg-[#c89d66] text-[#dfc08f] hover:text-[#090806] px-4 sm:px-5 py-2.5 text-[11px] font-semibold uppercase tracking-[0.18em] whitespace-nowrap transition-colors group"
             >
               <span>{data.button_text}</span>
               <ArrowRight className="w-3.5 h-3.5 transition-transform group-hover:translate-x-0.5" />

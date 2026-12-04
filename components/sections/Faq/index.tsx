@@ -75,12 +75,9 @@ export default function Faq({ data }: { data: FaqSectionData }) {
                   type="button"
                   onClick={() => setOpenIdx(isOpen ? -1 : idx)}
                   aria-expanded={isOpen}
-                  className="w-full min-h-[108px] p-5 sm:p-6 flex items-center justify-between gap-4 text-left cursor-pointer"
+                  className="w-full px-5 py-4 flex items-center justify-between gap-4 text-left cursor-pointer"
                 >
                   <div className="min-w-0 flex-1">
-                    <span className="font-serif text-xs font-bold text-[#9e7440] block mb-1">
-                      {String(idx + 1).padStart(2, "0")}
-                    </span>
                     <span className="font-serif text-base sm:text-lg font-semibold leading-snug text-[#0c121e] block">
                       {item.question}
                     </span>

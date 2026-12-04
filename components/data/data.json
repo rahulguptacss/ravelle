@@ -92,8 +92,8 @@
                 { "key": "timepieces", "component": "Timepieces" },
                 { "key": "process", "component": "Process" },
                 { "key": "testimonials", "component": "Testimonials" },
-                { "key": "contact", "component": "Contact" },
-                { "key": "faq", "component": "Faq" }
+                { "key": "faq", "component": "Faq" },
+                { "key": "contact", "component": "Contact" }
               ]
             }
           },
@@ -370,7 +370,7 @@
                   "quote": "Their macro movement dossier and transparent amplitude readings gave me complete confidence acquiring my first perpetual calendar.",
                   "name": "Victoria Chen",
                   "role": "Managing Partner, New York",
-                  "avatar": "/img/testimonial-2.webp",
+                  "avatar": "/img/testimonial-3.webp",
                   "rating": 5,
                   "acquisition": "Perpetual Calendar Acquisition"
                 },
@@ -378,7 +378,7 @@
                   "quote": "Henri's cleanroom overhaul returned my grandfather's 1968 dress watch to chronometer accuracy without touching the original dial patina.",
                   "name": "Marcus Thorne",
                   "role": "Architect, London",
-                  "avatar": "/img/testimonial-3.webp",
+                  "avatar": "/img/testimonial-2.webp",
                   "rating": 5,
                   "acquisition": "Full Calibre Conservation"
                 },
@@ -386,7 +386,7 @@
                   "quote": "From private services viewing to armored delivery in Geneva, every detail of my tourbillon commission was handled with quiet precision.",
                   "name": "Claire Beaumont",
                   "role": "Aviation Executive, Geneva",
-                  "avatar": "/img/service-watches.webp",
+                  "avatar": "/img/testimonial-4.webp",
                   "rating": 5,
                   "acquisition": "Openworked Tourbillon Edition"
                 }

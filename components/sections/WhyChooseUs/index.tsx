@@ -2,7 +2,6 @@
 
 import { motion } from "framer-motion";
 import {
-  ArrowRight,
   Award,
   Gem,
   ShieldCheck,
@@ -123,11 +122,6 @@ export default function WhyChooseUs({ data }: { data: WhyChooseUsSectionData }) 
                   <p className="text-xs sm:text-[13.5px] text-stone-300 leading-relaxed">
                     {item.description}
                   </p>
-                </div>
-
-                {/* Bottom Arrow */}
-                <div className="mt-6 pt-1 text-[#dfc08f] group-hover:translate-x-1 transition-transform">
-                  <ArrowRight className="w-5 h-5" />
                 </div>
               </motion.article>
             );
